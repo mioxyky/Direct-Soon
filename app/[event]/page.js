@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import EventView from "./view";
 
-const routes = {christmas:"christmas", "new-year":"new-year", noel:"christmas", "nouvel-an":"new-year"};
+const routes = {christmas:"christmas", "new-year":"new-year", noel:"christmas"};
 export function generateStaticParams() {
   return Object.keys(routes).map(event=>({event}));
 }
