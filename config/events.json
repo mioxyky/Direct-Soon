@@ -3,8 +3,8 @@
     "label": "Noël",
     "target": {
       "month": 12,
-      "day": 24,
-      "hour": 16
+      "day": 25,
+      "hour": 0
     },
     "reset": {
       "month": 12,
@@ -15,6 +15,11 @@
       "month": 12,
       "day": 17,
       "hour": 0
+    },
+    "clockStart": {
+      "month": 12,
+      "day": 24,
+      "hour": 16
     }
   },
   "new-year": {

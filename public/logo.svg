@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="direct-soon-title">
+  <title id="direct-soon-title">Direct Soon</title>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2788ff"/>
+      <stop offset="1" stop-color="#1054c7"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#ff6574"/>
+      <stop offset="1" stop-color="#f51f42"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#blue)"/>
+  <rect x=".75" y=".75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1.5"/>
+  <path fill="#fff" fill-rule="evenodd" d="M17 13h14.5C44.8 13 53 20.7 53 32S44.8 51 31.5 51H17a3 3 0 0 1-3-3V16a3 3 0 0 1 3-3Zm9 10v18h5.2c6.6 0 10.1-3.3 10.1-9s-3.5-9-10.1-9H26Z"/>
+  <circle cx="49" cy="48" r="8.5" fill="#145bcf"/>
+  <circle cx="49" cy="48" r="6.5" fill="url(#red)"/>
+</svg>

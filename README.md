@@ -36,3 +36,9 @@ Les dates sont calculées dans le fuseau local du navigateur. Les affichages son
 - `/` accueil
 - `/christmas` Noël
 - `/new-year` Nouvel An
+
+## Affichage
+
+Les commandes en haut permettent de changer de thème et de passer en plein écran. Cliquez sur l’écran ou appuyez sur Échap pour quitter le plein écran.
+
+Sur la page du Nouvel An, le bouton temporaire « Tester les feux » lance une prévisualisation de 60 secondes. Cliquez sur « Arrêter le test » pour revenir à l’affichage normal.

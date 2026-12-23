@@ -10,11 +10,17 @@ const state = (id, ...parts) => getEventState(id, date(...parts), config);
 test("Christmas decoration and annual reset", () => {
   assert.equal(state("christmas",2026,12,16,23,59,59).decorated,false);
   assert.equal(state("christmas",2026,12,17).decorated,true);
-  assert.equal(state("christmas",2026,12,24,16).remaining,0);
+  assert.equal(state("christmas",2026,12,23).showClock,false);
+  assert.equal(state("christmas",2026,12,24,15,59,59).showClock,false);
+  assert.equal(state("christmas",2026,12,24,16).showClock,true);
+  assert.equal(state("christmas",2026,12,25,23,59,59).showClock,true);
+  assert.equal(state("christmas",2026,12,24,16).remaining,8*60*60*1000);
+  assert.equal(state("christmas",2026,12,25).remaining,0);
   assert.equal(state("christmas",2026,12,25,23,59,59).remaining,0);
   const next = state("christmas",2026,12,26);
   assert.equal(next.target.getFullYear(),2027);
   assert.equal(next.decorated,false);
+  assert.equal(next.showClock,false);
   assert.ok(state("christmas",2027,1,1).remaining > 0);
 });
 
