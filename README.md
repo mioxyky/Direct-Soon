@@ -35,7 +35,7 @@ Les dates sont calculées dans le fuseau local du navigateur. Les affichages son
 
 - `/` accueil
 - `/noel` Noël
-- `/nouvel-an` Nouvel An
+- `/new-year` Nouvel An (alias `/nouvel-an`)
 
 ## Affichage
 
