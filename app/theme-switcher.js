@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import {useLanguage} from "./language";
 
 const themes = ["auto", "light", "dark", "oled"];
-const labels = {auto:"Automatique", light:"Clair", dark:"Sombre", oled:"OLED"};
+
 
 function ThemeIcon({theme}) {
   const paths = {
@@ -16,6 +17,8 @@ function ThemeIcon({theme}) {
 }
 
 export default function ThemeSwitcher() {
+  const {t} = useLanguage();
+  const labels = {auto:t.auto,light:t.light,dark:t.dark,oled:t.oled};
   const [theme,setTheme] = useState("auto");
   useEffect(() => {
     const sync = () => {
@@ -36,7 +39,7 @@ export default function ThemeSwitcher() {
     setTheme(next);
   }
   return <button className="theme-toggle" type="button" onClick={cycle}
-    aria-label={'Thème : '+labels[theme]+'. Passer à '+labels[next]+'.'} title={'Thème : '+labels[theme]}>
+    aria-label={t.theme+': '+labels[theme]+' → '+labels[next]} title={t.theme+': '+labels[theme]}>
     <ThemeIcon theme={theme}/>
   </button>;
 }

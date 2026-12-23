@@ -1,17 +1,18 @@
 import { notFound } from "next/navigation";
 import EventView from "./view";
 
+const routes = {christmas:"christmas", "new-year":"new-year", noel:"christmas", "nouvel-an":"new-year"};
 export function generateStaticParams() {
-  return [{event:"christmas"}, {event:"new-year"}];
+  return Object.keys(routes).map(event=>({event}));
 }
 
 export async function generateMetadata({params}) {
   const {event} = await params;
-  return {title: (event === "christmas" ? "Noël" : "Nouvel An") + " — Direct Soon"};
+  return {title:(routes[event] === "christmas" ? "Noël" : "Nouvel An") + " — Direct Soon"};
 }
 
 export default async function EventPage({params}) {
   const {event} = await params;
-  if (!["christmas", "new-year"].includes(event)) notFound();
-  return <EventView id={event}/>;
+  if (!Object.hasOwn(routes,event)) notFound();
+  return <EventView id={routes[event]}/>;
 }
