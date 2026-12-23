@@ -44,7 +44,10 @@ export function Fireworks({target}) {
       const elapsed = (now.getTime() - target)/1000;
       ctx.clearRect(0,0,width,height);
       ctx.globalCompositeOperation = "lighter";
-      for (let n=0; n<85; n++) {
+      // Only draw launches and particles that can still be visible.
+      const first = Math.max(0, Math.floor((elapsed - 4.5) / .72));
+      const last = Math.floor(elapsed / .72);
+      for (let n=first; n<=last; n++) {
         const age = elapsed - n*.72;
         const flight = .85 + random(n+11)*.65;
         const x = width*(.08+random(n+1)*.84);

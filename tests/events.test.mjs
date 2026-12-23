@@ -29,7 +29,9 @@ test("New Year clock, fireworks and reset", () => {
   assert.equal(state("new-year",2026,12,31,16).showClock,true);
   assert.equal(state("new-year",2027,1,1).remaining,0);
   assert.equal(state("new-year",2027,1,1).fireworks,true);
-  assert.equal(state("new-year",2027,1,1,0,1).fireworks,false);
+  assert.equal(state("new-year",2027,1,1,0,1).fireworks,true);
+  assert.equal(state("new-year",2027,1,1,0,4,59).fireworks,true);
+  assert.equal(state("new-year",2027,1,1,0,5).fireworks,false);
   assert.equal(state("new-year",2027,1,1,7,59,59).showClock,true);
   const next = state("new-year",2027,1,1,8);
   assert.equal(next.showClock,false);

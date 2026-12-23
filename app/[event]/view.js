@@ -59,7 +59,6 @@ export default function EventView({id}) {
           <span className="unit-label">{units[i]}</span>
         </div>)}
       </div>
-      <p className="count-caption">Temps restant</p>
     </section>
     {/* Temporary control for previewing the New Year animation. */}
     {id === "new-year" && <button className="test-fireworks" type="button"
