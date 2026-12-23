@@ -41,7 +41,7 @@ Les dates sont calculées dans le fuseau local du navigateur. Les affichages son
 
 Les commandes en haut permettent de changer de thème et de passer en plein écran. Cliquez sur l’écran ou appuyez sur Échap pour quitter le plein écran.
 
-Sur la page `/teste/nouvel-an`, le bouton temporaire « Tester les feux » lance une prévisualisation de 5 minutes. Cliquez sur « Arrêter le test » pour revenir à l’affichage normal.
+Sur la page `/test/new-year`, le bouton temporaire « Tester les feux » lance une prévisualisation de 5 minutes. Cliquez sur « Arrêter le test » pour revenir à l’affichage normal.
 
 ## Langue et affichage
 
